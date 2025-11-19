@@ -1,0 +1,130 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "email": "demo@travelbook.com",
+      "password": "password123",
+      "name": "Demo User",
+      "phone": "+1234567890",
+      "address": "123 Main Street, City, State 12345",
+      "preferences": {
+        "newsletter": true,
+        "notifications": true
+      },
+      "createdAt": "2024-01-15T10:00:00Z"
+    }
+  ],
+  "packages": [
+    {
+      "id": 1,
+      "name": "Beach Paradise Getaway",
+      "description": "7 days in tropical paradise with luxury accommodations and all-inclusive amenities. Perfect for couples and families seeking sun, sand, and relaxation.",
+      "price": 150000,
+      "duration": "7 days 6 nights",
+      "inclusions": ["Luxury Beach Resort", "All Meals Included", "Airport Transfer", "Spa Access", "Water Sports", "Island Tour", "Sunset Cruise"],
+      "images": [
+        "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80",
+        "https://images.unsplash.com/photo-1519046904884-53103b34b206?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80"
+      ],
+      "category": "beach",
+      "location": "Maldives",
+      "rating": 4.8,
+      "reviewCount": 127,
+      "maxGuests": 8,
+      "availability": 5
+    },
+    {
+      "id": 2,
+      "name": "Mountain Adventure Trek",
+      "description": "5 days of thrilling hiking adventure in the magnificent mountains. Experience breathtaking views and connect with nature.",
+      "price": 120000,
+      "duration": "5 days 4 nights",
+      "inclusions": ["Expert Mountain Guide", "Mountain Lodge Accommodation", "Equipment Rental", "All Meals", "Safety Gear", "Camping Experience", "Wildlife Safari"],
+      "images": [
+        "https://images.unsplash.com/photo-1464822759844-d62e92f0bb51?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80",
+        "https://images.unsplash.com/photo-1464822759844-d62e92f0bb51?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80"
+      ],
+      "category": "mountain",
+      "location": "Swiss Alps",
+      "rating": 4.6,
+      "reviewCount": 89,
+      "maxGuests": 12,
+      "availability": 8
+    },
+    {
+      "id": 3,
+      "name": "City Explorer Deluxe",
+      "description": "4 days exploring the vibrant city life, cultural landmarks, and culinary delights of metropolitan destinations.",
+      "price": 80000,
+      "duration": "4 days 3 nights",
+      "inclusions": ["Boutique City Hotel", "Professional Tour Guide", "Museum Tickets", "City Transportation Pass", "Food Tour", "Shopping Vouchers", "Nightlife Experience"],
+      "images": [
+        "https://images.unsplash.com/photo-1513628253939-010e72ac66cd?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80",
+        "https://images.unsplash.com/photo-1485871981521-5b1fd3805eee?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80"
+      ],
+      "category": "city",
+      "location": "New York, USA",
+      "rating": 4.4,
+      "reviewCount": 203,
+      "maxGuests": 6,
+      "availability": 10
+    },
+    {
+      "id": 4,
+      "name": "Luxury Spa Retreat",
+      "description": "3 days of ultimate relaxation and rejuvenation at a world-class wellness resort with premium spa treatments.",
+      "price": 90000,
+      "duration": "3 days 2 nights",
+      "inclusions": ["5-Star Resort", "Daily Spa Treatments", "Gourmet Healthy Meals", "Yoga Sessions", "Meditation Classes", "Pool Access", "Wellness Consultation"],
+      "images": [
+        "https://images.unsplash.com/photo-1544551763-46a013bb70d5?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80",
+        "https://images.unsplash.com/photo-1566073771259-6a8506099945?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80"
+      ],
+      "category": "luxury",
+      "location": "Bali, Indonesia",
+      "rating": 4.9,
+      "reviewCount": 156,
+      "maxGuests": 4,
+      "availability": 3
+    },
+    {
+      "id": 5,
+      "name": "Cultural Heritage Tour",
+      "description": "6 days exploring ancient heritage sites, traditional villages, and historical monuments with expert guides.",
+      "price": 110000,
+      "duration": "6 days 5 nights",
+      "inclusions": ["Heritage Hotel Stay", "Expert Historian Guide", "All Entrance Fees", "Traditional Meals", "Cultural Shows", "Local Artisan Visits", "Photography Sessions"],
+      "images": [
+        "https://images.unsplash.com/photo-1526139337007-7cef44e2d7a0?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80",
+        "https://images.unsplash.com/photo-1523059623039-a9ed027e7fad?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80"
+      ],
+      "category": "cultural",
+      "location": "Kyoto, Japan",
+      "rating": 4.7,
+      "reviewCount": 94,
+      "maxGuests": 10,
+      "availability": 6
+    },
+    {
+      "id": 6,
+      "name": "Wildlife Safari Expedition",
+      "description": "4 days of thrilling wildlife encounters in national parks with professional guides and comfortable lodging.",
+      "price": 130000,
+      "duration": "4 days 3 nights",
+      "inclusions": ["Jungle Lodge Accommodation", "Professional Safari Guide", "Jeep Safari Rides", "All Meals", "Park Entry Fees", "Bird Watching", "Nature Walks"],
+      "images": [
+        "https://images.unsplash.com/photo-1516426122078-c23e76319801?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80",
+        "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80"
+      ],
+      "category": "adventure",
+      "location": "Serengeti, Tanzania",
+      "rating": 4.8,
+      "reviewCount": 67,
+      "maxGuests": 8,
+      "availability": 4
+    }
+  ],
+  "bookings": [],
+  "reviews": [],
+  "wishlists": []
+}
